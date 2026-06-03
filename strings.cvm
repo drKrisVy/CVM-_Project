@@ -1,0 +1,4 @@
+let greeting = "CVM++ string is working";
+print greeting;
+let name = "Hello world";
+print name;

@@ -1,0 +1,12 @@
+
+build/
+cmake-build-debug/
+cmake-build-release/
+
+# Mac OS specific
+.DS_Store
+
+# Compiled Executables
+cvm
+*.o
+*.out

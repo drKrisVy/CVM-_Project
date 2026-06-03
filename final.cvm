@@ -1,0 +1,4 @@
+let start = clock();
+print "Native FFI is online!";
+print "Current Unix Timestamp:";
+print start;

@@ -1,0 +1,11 @@
+let i = 0;
+let sum = 0;
+
+while (i < 1000000) {
+    let heavy_math = 10 * 10 * 10 * 10 * 10; 
+    let sum = sum + i;
+    let i = i + 1;
+}
+
+print "Final Sum:";
+print sum;
